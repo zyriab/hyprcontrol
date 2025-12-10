@@ -1,0 +1,9 @@
+CompileFlags:
+  CompilationDatabase: build
+  Add:
+    - -xc  # Treat all files as C, not C++
+  Remove:
+    - -xc++  # Remove any C++ flags
+
+# Note: --query-driver and --clang-tidy are command-line flags,
+# not .clangd config options. They must be passed via nvim config.
